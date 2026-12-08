@@ -1,3 +1,7 @@
+
+To all the doubters:
+https://www.reddit.com/r/CapeCellular/comments/1yfpkn6/comment/19tss1c867bcw/?screen_view_count=10
+
 <p align="center">
   <img src="./profile/hero.svg" alt="Nemesis Hubris" width="100%" />
 </p>
